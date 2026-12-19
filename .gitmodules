@@ -2,3 +2,6 @@
     path = GraphIK
     url  = git@github.com:gvurbaitis/GraphIK.git
     branch = generative_ik
+[submodule "paper"]
+	path = paper
+	url = https://github.com/cjstahoviak/IK-Solving-With-AI-Paper.git
